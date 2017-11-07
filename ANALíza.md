@@ -8,6 +8,7 @@ Welcome to the DreamTeamCoffeeProject wiki!
 6) Wireframes + PageFlow (IMG) - axure
 2 - 6 = Visio
 
-
-
-Class Diagram
+Deadlines
+Adventura - 26.11
+Review Analýza - 5.12
+Analýza Final - 12.12
